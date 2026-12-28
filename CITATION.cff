@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Open ECG Check"
+abstract: "An offline tool that tests any ECG model on local recordings: signals with no heartbeat, damaged recordings, and accuracy against local clinicians' readings."
+type: software
+authors:
+  - name: "Omara Christian Kenneth"
+version: 0.1.0
+date-released: 2026-12-28
+license: Apache-2.0
+repository-code: "https://github.com/crisomara/open-ecg-check"
+keywords:
+  - ECG
+  - electrocardiogram
+  - machine learning
+  - model evaluation
+  - robustness
+  - global health
