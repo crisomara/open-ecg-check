@@ -11,6 +11,9 @@ has no simple way to ask: does it work here, on our machines and our patients? O
 answer that. It runs on an ordinary laptop, works offline, needs only Python and NumPy, and writes a plain report that a
 clinician can read.
 
+It supports Sustainable Development Goal 3 (good health and well-being) by helping hospitals check AI tools on their
+own patients before relying on them.
+
 **Status: first version (0.1).** It has been tested on made-up ECGs and toy models only. It has not yet been used in a
 hospital. Feedback from people who test ECG models is very welcome.
 
@@ -28,6 +31,7 @@ hospital. Feedback from people who test ECG models is very welcome.
 - [Run the tests](#run-the-tests)
 - [Contributing](#contributing)
 - [Citing](#citing)
+- [Ownership and governance](#ownership-and-governance)
 - [Licence](#licence)
 
 ## What it checks
@@ -154,6 +158,9 @@ You can also run it as `python -m open_ecg_check`.
 The tool sends nothing over the network. It only reads your recordings. The report holds totals, with no recording, file
 name or patient detail. The model you connect is separate code: check for yourself that it does not send data anywhere.
 
+Full statement, including the data protection laws that commonly apply: [PRIVACY.md](PRIVACY.md). To report a security
+problem, see [SECURITY.md](SECURITY.md).
+
 ## Limits
 
 - This is a research tool. It is not a medical device, and it does not approve or certify a model.
@@ -180,13 +187,20 @@ Issues and pull requests are welcome, especially:
 - new kinds of realistic damage (for example electrode motion recorded from real patients),
 - readers for more ECG file formats.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Please never attach patient recordings or anything that could identify a
+See [CONTRIBUTING.md](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUCT.md). Please never attach patient recordings or anything that could identify a
 patient to an issue or pull request.
 
 ## Citing
 
 If you use Open ECG Check in your work, please cite it. GitHub shows a "Cite this repository" button, based on
 [CITATION.cff](CITATION.cff).
+
+## Ownership and governance
+
+Open ECG Check is owned by Omara Christian Kenneth, who holds the copyright in the code and documentation in this
+repository (see [NOTICE](NOTICE)). It was written by the Kardiasense team, a health technology venture working in Uganda
+and Kenya. Contributors keep their own copyright and license their changes to everyone under Apache 2.0. How decisions
+and releases are made is in [GOVERNANCE.md](GOVERNANCE.md); changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## Licence
 

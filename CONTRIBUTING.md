@@ -2,6 +2,9 @@
 
 Thank you for helping. This project is small, so short and focused changes are easiest to review.
 
+Everyone taking part follows the [code of conduct](CODE_OF_CONDUCT.md). Security problems go through
+[SECURITY.md](SECURITY.md), not public issues.
+
 ## Never share patient data
 
 Do not attach ECG recordings, labels, screenshots of patient records, or anything else that could identify a patient to an
