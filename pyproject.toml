@@ -7,7 +7,7 @@ name = "open-ecg-check"
 version = "0.1.0"
 description = "Test any ECG model on your own recordings before you trust it"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "Apache-2.0" }
 authors = [{ name = "Omara Christian Kenneth" }]
 dependencies = ["numpy>=1.24"]
