@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/crisomara/open-ecg-check/actions/workflows/ci.yml/badge.svg)](https://github.com/crisomara/open-ecg-check/actions/workflows/ci.yml)
 [![licence: Apache 2.0](https://img.shields.io/badge/licence-Apache%202.0-blue.svg)](LICENSE)
-![python: 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)
+![python: 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 
 Test any ECG model on your own recordings before you trust it.
 
@@ -49,7 +49,7 @@ with each other the way a real recording's do.
 
 ## Try it in five minutes
 
-You need Python 3.9 or newer.
+You need Python 3.10 or newer.
 
 ```
 pip install git+https://github.com/crisomara/open-ecg-check.git
@@ -170,7 +170,7 @@ pytest
 ruff check .
 ```
 
-The tests also run on GitHub for Python 3.9 and 3.13 on every change.
+The tests also run on GitHub for Python 3.10 and 3.13 on every change.
 
 ## Contributing
 
